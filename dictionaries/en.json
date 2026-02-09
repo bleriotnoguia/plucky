@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "title": "Plucky - A Self-Control Filter & Lockbox Local",
+    "description": "Plucky is a self-control internet filter that helps you stick to your long-term goals. Lockbox Local is a secure desktop app for storing sensitive information with access delay."
+  },
+  "nav": {
+    "about": "About Plucky",
+    "features": "Features",
+    "lockbox": "Lockbox Local",
+    "resources": "Resources",
+    "community": "Community",
+    "getPlucky": "Get Plucky"
+  },
+  "hero": {
+    "badge": "Self-control for the digital age",
+    "titleLine1": "Take Control of Your",
+    "titleLine2": "Internet Habits",
+    "subtitle": "Plucky is a powerful self-control filter that helps you stick to your long-term goals rather than give in to short-term internet temptations. You set the boundaries, Plucky enforces them.",
+    "downloadBtn": "Download Plucky",
+    "learnMoreBtn": "Learn More",
+    "availableOn": "Available on:",
+    "windows": "Windows",
+    "macos": "macOS",
+    "linux": "Linux",
+    "android": "Android"
+  },
+  "about": {
+    "label": "About",
+    "title": "What is Plucky?",
+    "subtitle": "Plucky (formerly Pluckeye) is a self-control internet filter designed to help you make internet choices in moments of strength rather than weakness.",
+    "card1Title": "Image Blocking",
+    "card1Text": "In classic mode, Plucky blocks all images and videos on all sites. You control exactly which sites are allowed to show media content.",
+    "card2Title": "Smart Delay",
+    "card2Text": "When you allow a site, there's a delay you choose ahead of time (e.g. 5 minutes or 5 hours). This gives your disciplined self time to reconsider impulsive decisions.",
+    "card3Title": "Self-Control",
+    "card3Text": "Plucky can't be uninstalled until after the delay. Its features combine to put your best self in charge, helping you choose what you want in the long run rather than right now.",
+    "quote": "You have two selves at war: the disciplined self and the impulsive self. Plucky hands the controls to the disciplined self by using a delay.",
+    "whyTitle": "Why It Works",
+    "whyText1": "Research shows that a delay helps people resist addictive behaviors. Plucky leverages this principle to ensure you make internet choices aligned with your long-term goals and values.",
+    "whyText2": "Plucky is used in over 100 countries and is trusted by organizations like Pure Desire, Be Broken, Focus on the Family, and others.",
+    "learnMoreBtn": "Learn More About Plucky",
+    "statCountries": "Countries",
+    "statPrice": "/month sliding scale",
+    "statTrial": "Days free trial"
+  },
+  "features": {
+    "label": "Features",
+    "title": "Powerful Yet Simple",
+    "subtitle": "Plucky offers a comprehensive set of features to help you manage your internet usage effectively.",
+    "items": [
+      {
+        "title": "Rules & Filters",
+        "text": "Define custom rules to block or allow specific sites, content types, and media."
+      },
+      {
+        "title": "Configurable Delay",
+        "text": "Set your own delay period. Changes don't take effect immediately, preventing impulsive decisions."
+      },
+      {
+        "title": "Scheduling (When)",
+        "text": "Configure time-based rules so certain sites are only available during specific hours or days."
+      },
+      {
+        "title": "Approvers & Supporters",
+        "text": "Add trusted people who can approve configuration changes, adding an extra layer of accountability."
+      },
+      {
+        "title": "Imports & Sync",
+        "text": "Import configurations and synchronize settings across multiple devices through the user site."
+      },
+      {
+        "title": "Cross-Platform",
+        "text": "Available on Windows, macOS, Linux, and Android. Works across your devices seamlessly."
+      },
+      {
+        "title": "Verdicts & Inspectors",
+        "text": "See exactly why a page was blocked or allowed, and assign inspectors to review your configuration."
+      },
+      {
+        "title": "Community Support",
+        "text": "An active community forum and growing documentation to help you get started and optimize your setup."
+      }
+    ]
+  },
+  "lockbox": {
+    "label": "Companion App",
+    "title": "Lockbox Local v2.0",
+    "subtitle": "A secure desktop application for storing sensitive information with access delay, inspired by the Plucky ecosystem.",
+    "infoTitle": "Your Secrets, Secured Locally",
+    "infoText1": "Lockbox Local is inspired by Pluckeye Lockbox, a web application that lets you store information in \"boxes\" that can only be accessed after a delay period. This is useful if you need to hide a password from yourself, for help with self-control.",
+    "infoText2": "Unlike the online version, Lockbox Local keeps everything on your machine — no cloud dependency, no risk of service shutdown, and boxes never self-destruct.",
+    "viewOnGithub": "View on GitHub",
+    "download": "Download",
+    "features": [
+      {
+        "title": "AES-256-GCM Encryption",
+        "text": "Military-grade encryption with PBKDF2 key derivation (100,000 iterations)"
+      },
+      {
+        "title": "Configurable Access Delay",
+        "text": "Set a waiting period before content becomes accessible"
+      },
+      {
+        "title": "Auto Re-Lock",
+        "text": "Content automatically locks again after a defined period"
+      },
+      {
+        "title": "Master Password",
+        "text": "Global application protection with a single master password"
+      },
+      {
+        "title": "Categories & Search",
+        "text": "Organize and find your lockboxes with categories and search"
+      },
+      {
+        "title": "Dark & Light Theme",
+        "text": "Adaptive interface that matches your preferences"
+      }
+    ],
+    "comparisonTitle": "Evolution from v1 to v2",
+    "comparisonHeaders": ["Feature", "v1 (Java)", "v2 (Tauri)"],
+    "comparisonRows": [
+      ["Bundle Size", "~100 MB", "~15 MB"],
+      ["RAM Usage", "~150 MB", "~50 MB"],
+      ["Encryption", "None", "AES-256-GCM"],
+      ["Master Password", false, true],
+      ["Categories", false, true],
+      ["Search", false, true],
+      ["Dark Theme", false, true],
+      ["Export Format", ".lbf (text)", ".json"]
+    ]
+  },
+  "resources": {
+    "label": "Resources",
+    "title": "Useful Links",
+    "subtitle": "Everything you need to get started with Plucky and Lockbox Local.",
+    "items": [
+      {
+        "title": "Official Website",
+        "text": "Learn about Plucky's features, philosophy, pricing, and more on the official website.",
+        "link": "pluckyfilter.com",
+        "url": "https://pluckyfilter.com/",
+        "icon": "globe"
+      },
+      {
+        "title": "Download Plucky",
+        "text": "Get the latest version of Plucky for your operating system. Available for Windows, macOS, Linux, and Android.",
+        "link": "getplucky.net",
+        "url": "https://getplucky.net/",
+        "icon": "download"
+      },
+      {
+        "title": "Documentation",
+        "text": "Comprehensive manual covering installation, configuration, rules, features, and troubleshooting.",
+        "link": "docs.pluckeye.net",
+        "url": "https://docs.pluckeye.net/",
+        "icon": "book-open"
+      },
+      {
+        "title": "Community Forum",
+        "text": "Join the community discussion. Get help, share your configuration, and connect with other users.",
+        "link": "discourse.pluckeye.net",
+        "url": "https://discourse.pluckeye.net/",
+        "icon": "messages-square"
+      },
+      {
+        "title": "Lockbox Local (GitHub)",
+        "text": "View the source code, contribute, or download the latest release of Lockbox Local.",
+        "link": "github.com/bleriotnoguia/lockbox-local",
+        "url": "https://github.com/bleriotnoguia/lockbox-local",
+        "icon": "github"
+      },
+      {
+        "title": "Configuration Guide",
+        "text": "Learn about Figs (configuration items), rules, features, delays, scheduling, and more.",
+        "link": "docs.pluckeye.net/figs",
+        "url": "https://docs.pluckeye.net/figs",
+        "icon": "settings"
+      }
+    ]
+  },
+  "community": {
+    "label": "Get Started",
+    "title": "Join the Community",
+    "subtitle": "Plucky has a growing community of people committed to healthier internet habits.",
+    "gettingStartedTitle": "Getting Started with Plucky",
+    "steps": [
+      {
+        "title": "Download & Install",
+        "text": "Visit getplucky.net and download the installer for your OS."
+      },
+      {
+        "title": "Configure Your Rules",
+        "text": "Set up your blocking rules and delay. Check the documentation for guidance."
+      },
+      {
+        "title": "Set a Delay",
+        "text": "Choose a delay period (e.g. 30 minutes) so changes don't take effect immediately."
+      },
+      {
+        "title": "Add Supporters",
+        "text": "Optionally add trusted people as approvers for extra accountability."
+      }
+    ],
+    "helpTitle": "Need Help?",
+    "helpText": "The Plucky Forum is the best place to ask questions, share tips, and get support from experienced users.",
+    "visitForum": "Visit the Forum",
+    "trustedTitle": "Trusted By",
+    "trustedOrgs": ["Pure Desire", "Be Broken", "Focus on the Family", "Pure Life Alliance", "Prodigals International", "Sexual Integrity Leaders"],
+    "pricingTitle": "Pricing",
+    "pricingText": "$0–15/month sliding scale. Free 30-day trial. Free in countries where USD payments are unrealistic.",
+    "viewPricing": "View Pricing"
+  },
+  "testimonials": {
+    "label": "Testimonials",
+    "title": "What Users Say",
+    "items": [
+      {
+        "quote": "Of all the filters I've tried, only Plucky works for me.",
+        "author": "Scott"
+      },
+      {
+        "quote": "As a software developer, I needed a filter strong enough to block bypass attempts. Plucky was it.",
+        "author": "Ben"
+      },
+      {
+        "quote": "I'm a better husband and father because I get my work done instead of getting derailed by YouTube.",
+        "author": "Robby"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Take Courage. Take Control.",
+    "subtitle": "Start your journey toward healthier internet habits today. Download Plucky and take the first step.",
+    "getPlucky": "Get Plucky Free",
+    "getLockbox": "Get Lockbox Local"
+  },
+  "footer": {
+    "brandText": "A self-control filter that helps you stick to your long-term goals on the internet.",
+    "plucky": "Plucky",
+    "pluckyLinks": {
+      "officialSite": "Official Site",
+      "download": "Download",
+      "documentation": "Documentation",
+      "forum": "Forum"
+    },
+    "lockboxLocal": "Lockbox Local",
+    "lockboxLinks": {
+      "github": "GitHub Repository",
+      "releases": "Releases",
+      "issues": "Report an Issue"
+    },
+    "resourcesTitle": "Resources",
+    "resourcesLinks": {
+      "configGuide": "Configuration Guide",
+      "howToVideos": "How-To Videos",
+      "troubleshooting": "Troubleshooting",
+      "faq": "FAQ"
+    },
+    "copyright": "Plucky & Lockbox Local. Built with care by",
+    "authorName": "Bleriot Noguia"
+  }
+}

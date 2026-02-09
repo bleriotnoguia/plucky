@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "title": "Plucky - Un filtre d'autocontrôle & Lockbox Local",
+    "description": "Plucky est un filtre Internet d'autocontrôle qui vous aide à respecter vos objectifs à long terme. Lockbox Local est une application de bureau sécurisée pour stocker des informations sensibles avec un délai d'accès."
+  },
+  "nav": {
+    "about": "À propos",
+    "features": "Fonctionnalités",
+    "lockbox": "Lockbox Local",
+    "resources": "Ressources",
+    "community": "Communauté",
+    "getPlucky": "Obtenir Plucky"
+  },
+  "hero": {
+    "badge": "L'autocontrôle à l'ère numérique",
+    "titleLine1": "Reprenez le Contrôle de Vos",
+    "titleLine2": "Habitudes Internet",
+    "subtitle": "Plucky est un puissant filtre d'autocontrôle qui vous aide à respecter vos objectifs à long terme plutôt que de céder aux tentations à court terme sur Internet. Vous définissez les limites, Plucky les applique.",
+    "downloadBtn": "Télécharger Plucky",
+    "learnMoreBtn": "En Savoir Plus",
+    "availableOn": "Disponible sur :",
+    "windows": "Windows",
+    "macos": "macOS",
+    "linux": "Linux",
+    "android": "Android"
+  },
+  "about": {
+    "label": "À propos",
+    "title": "Qu'est-ce que Plucky ?",
+    "subtitle": "Plucky (anciennement Pluckeye) est un filtre Internet d'autocontrôle conçu pour vous aider à faire vos choix en ligne dans des moments de force plutôt que de faiblesse.",
+    "card1Title": "Blocage d'Images",
+    "card1Text": "En mode classique, Plucky bloque toutes les images et vidéos sur tous les sites. Vous contrôlez exactement quels sites sont autorisés à afficher du contenu média.",
+    "card2Title": "Délai Intelligent",
+    "card2Text": "Lorsque vous autorisez un site, un délai que vous avez choisi à l'avance s'applique (ex : 5 minutes ou 5 heures). Cela donne à votre moi discipliné le temps de reconsidérer les décisions impulsives.",
+    "card3Title": "Autocontrôle",
+    "card3Text": "Plucky ne peut pas être désinstallé avant la fin du délai. Ses fonctionnalités se combinent pour mettre votre meilleur moi aux commandes, vous aidant à choisir ce que vous voulez sur le long terme plutôt qu'immédiatement.",
+    "quote": "Vous avez deux moi en guerre : le moi discipliné et le moi impulsif. Plucky confie les commandes au moi discipliné en utilisant un délai.",
+    "whyTitle": "Pourquoi Ça Marche",
+    "whyText1": "La recherche montre qu'un délai aide les gens à résister aux comportements addictifs. Plucky exploite ce principe pour vous assurer de faire des choix Internet alignés avec vos objectifs et valeurs à long terme.",
+    "whyText2": "Plucky est utilisé dans plus de 100 pays et est approuvé par des organisations comme Pure Desire, Be Broken, Focus on the Family, et d'autres.",
+    "learnMoreBtn": "En Savoir Plus sur Plucky",
+    "statCountries": "Pays",
+    "statPrice": "/mois tarif dégressif",
+    "statTrial": "Jours d'essai gratuit"
+  },
+  "features": {
+    "label": "Fonctionnalités",
+    "title": "Puissant et Simple",
+    "subtitle": "Plucky offre un ensemble complet de fonctionnalités pour vous aider à gérer efficacement votre utilisation d'Internet.",
+    "items": [
+      {
+        "title": "Règles et Filtres",
+        "text": "Définissez des règles personnalisées pour bloquer ou autoriser des sites, types de contenu et médias spécifiques."
+      },
+      {
+        "title": "Délai Configurable",
+        "text": "Définissez votre propre délai. Les changements ne prennent pas effet immédiatement, empêchant les décisions impulsives."
+      },
+      {
+        "title": "Planification (When)",
+        "text": "Configurez des règles basées sur le temps pour que certains sites ne soient disponibles qu'à des heures ou jours précis."
+      },
+      {
+        "title": "Approbateurs et Soutiens",
+        "text": "Ajoutez des personnes de confiance qui peuvent approuver les changements de configuration, ajoutant un niveau supplémentaire de responsabilité."
+      },
+      {
+        "title": "Imports et Sync",
+        "text": "Importez des configurations et synchronisez les paramètres sur plusieurs appareils via le site utilisateur."
+      },
+      {
+        "title": "Multi-Plateforme",
+        "text": "Disponible sur Windows, macOS, Linux et Android. Fonctionne sur tous vos appareils de manière transparente."
+      },
+      {
+        "title": "Verdicts et Inspecteurs",
+        "text": "Voyez exactement pourquoi une page a été bloquée ou autorisée, et assignez des inspecteurs pour examiner votre configuration."
+      },
+      {
+        "title": "Support Communautaire",
+        "text": "Un forum communautaire actif et une documentation croissante pour vous aider à démarrer et optimiser votre configuration."
+      }
+    ]
+  },
+  "lockbox": {
+    "label": "Application Compagnon",
+    "title": "Lockbox Local v2.0",
+    "subtitle": "Une application de bureau sécurisée pour stocker des informations sensibles avec un délai d'accès, inspirée de l'écosystème Plucky.",
+    "infoTitle": "Vos Secrets, Sécurisés Localement",
+    "infoText1": "Lockbox Local est inspiré de Pluckeye Lockbox, une application web qui vous permet de stocker des informations dans des « boîtes » accessibles uniquement après un délai. C'est utile si vous avez besoin de cacher un mot de passe à vous-même, pour vous aider avec l'autocontrôle.",
+    "infoText2": "Contrairement à la version en ligne, Lockbox Local garde tout sur votre machine — pas de dépendance au cloud, pas de risque d'arrêt de service, et les boîtes ne s'autodétruisent jamais.",
+    "viewOnGithub": "Voir sur GitHub",
+    "download": "Télécharger",
+    "features": [
+      {
+        "title": "Chiffrement AES-256-GCM",
+        "text": "Chiffrement de niveau militaire avec dérivation de clé PBKDF2 (100 000 itérations)"
+      },
+      {
+        "title": "Délai d'Accès Configurable",
+        "text": "Définissez un temps d'attente avant que le contenu ne devienne accessible"
+      },
+      {
+        "title": "Re-verrouillage Automatique",
+        "text": "Le contenu se verrouille automatiquement après une période définie"
+      },
+      {
+        "title": "Mot de Passe Maître",
+        "text": "Protection globale de l'application avec un seul mot de passe maître"
+      },
+      {
+        "title": "Catégories et Recherche",
+        "text": "Organisez et trouvez vos coffres avec des catégories et la recherche"
+      },
+      {
+        "title": "Thème Sombre et Clair",
+        "text": "Interface adaptative qui correspond à vos préférences"
+      }
+    ],
+    "comparisonTitle": "Évolution de la v1 à la v2",
+    "comparisonHeaders": ["Fonctionnalité", "v1 (Java)", "v2 (Tauri)"],
+    "comparisonRows": [
+      ["Taille du Bundle", "~100 Mo", "~15 Mo"],
+      ["Utilisation RAM", "~150 Mo", "~50 Mo"],
+      ["Chiffrement", "Aucun", "AES-256-GCM"],
+      ["Mot de passe maître", false, true],
+      ["Catégories", false, true],
+      ["Recherche", false, true],
+      ["Thème sombre", false, true],
+      ["Format d'export", ".lbf (texte)", ".json"]
+    ]
+  },
+  "resources": {
+    "label": "Ressources",
+    "title": "Liens Utiles",
+    "subtitle": "Tout ce dont vous avez besoin pour démarrer avec Plucky et Lockbox Local.",
+    "items": [
+      {
+        "title": "Site Officiel",
+        "text": "Découvrez les fonctionnalités, la philosophie, les tarifs et plus encore sur le site officiel de Plucky.",
+        "link": "pluckyfilter.com",
+        "url": "https://pluckyfilter.com/",
+        "icon": "globe"
+      },
+      {
+        "title": "Télécharger Plucky",
+        "text": "Obtenez la dernière version de Plucky pour votre système d'exploitation. Disponible pour Windows, macOS, Linux et Android.",
+        "link": "getplucky.net",
+        "url": "https://getplucky.net/",
+        "icon": "download"
+      },
+      {
+        "title": "Documentation",
+        "text": "Manuel complet couvrant l'installation, la configuration, les règles, les fonctionnalités et le dépannage.",
+        "link": "docs.pluckeye.net",
+        "url": "https://docs.pluckeye.net/",
+        "icon": "book-open"
+      },
+      {
+        "title": "Forum Communautaire",
+        "text": "Rejoignez la discussion communautaire. Obtenez de l'aide, partagez votre configuration et connectez-vous avec d'autres utilisateurs.",
+        "link": "discourse.pluckeye.net",
+        "url": "https://discourse.pluckeye.net/",
+        "icon": "messages-square"
+      },
+      {
+        "title": "Lockbox Local (GitHub)",
+        "text": "Consultez le code source, contribuez ou téléchargez la dernière version de Lockbox Local.",
+        "link": "github.com/bleriotnoguia/lockbox-local",
+        "url": "https://github.com/bleriotnoguia/lockbox-local",
+        "icon": "github"
+      },
+      {
+        "title": "Guide de Configuration",
+        "text": "Apprenez les Figs (éléments de configuration), règles, fonctionnalités, délais, planification et plus encore.",
+        "link": "docs.pluckeye.net/figs",
+        "url": "https://docs.pluckeye.net/figs",
+        "icon": "settings"
+      }
+    ]
+  },
+  "community": {
+    "label": "Commencer",
+    "title": "Rejoignez la Communauté",
+    "subtitle": "Plucky a une communauté croissante de personnes engagées pour des habitudes Internet plus saines.",
+    "gettingStartedTitle": "Premiers Pas avec Plucky",
+    "steps": [
+      {
+        "title": "Télécharger et Installer",
+        "text": "Visitez getplucky.net et téléchargez l'installateur pour votre système."
+      },
+      {
+        "title": "Configurer Vos Règles",
+        "text": "Mettez en place vos règles de blocage et votre délai. Consultez la documentation pour des conseils."
+      },
+      {
+        "title": "Définir un Délai",
+        "text": "Choisissez un délai (ex : 30 minutes) pour que les changements ne prennent pas effet immédiatement."
+      },
+      {
+        "title": "Ajouter des Soutiens",
+        "text": "Ajoutez éventuellement des personnes de confiance comme approbateurs pour plus de responsabilité."
+      }
+    ],
+    "helpTitle": "Besoin d'Aide ?",
+    "helpText": "Le Forum Plucky est le meilleur endroit pour poser des questions, partager des astuces et obtenir du support d'utilisateurs expérimentés.",
+    "visitForum": "Visiter le Forum",
+    "trustedTitle": "Approuvé Par",
+    "trustedOrgs": ["Pure Desire", "Be Broken", "Focus on the Family", "Pure Life Alliance", "Prodigals International", "Sexual Integrity Leaders"],
+    "pricingTitle": "Tarification",
+    "pricingText": "0–15 $/mois tarif dégressif. Essai gratuit de 30 jours. Gratuit dans les pays où les paiements en USD sont irréalistes.",
+    "viewPricing": "Voir les Tarifs"
+  },
+  "testimonials": {
+    "label": "Témoignages",
+    "title": "Ce Que Disent les Utilisateurs",
+    "items": [
+      {
+        "quote": "De tous les filtres que j'ai essayés, seul Plucky fonctionne pour moi.",
+        "author": "Scott"
+      },
+      {
+        "quote": "En tant que développeur logiciel, j'avais besoin d'un filtre assez puissant pour bloquer les tentatives de contournement. Plucky était la solution.",
+        "author": "Ben"
+      },
+      {
+        "quote": "Je suis un meilleur mari et père parce que je fais mon travail au lieu de me laisser distraire par YouTube.",
+        "author": "Robby"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Prenez Courage. Prenez le Contrôle.",
+    "subtitle": "Commencez votre parcours vers des habitudes Internet plus saines dès aujourd'hui. Téléchargez Plucky et faites le premier pas.",
+    "getPlucky": "Obtenir Plucky Gratuitement",
+    "getLockbox": "Obtenir Lockbox Local"
+  },
+  "footer": {
+    "brandText": "Un filtre d'autocontrôle qui vous aide à respecter vos objectifs à long terme sur Internet.",
+    "plucky": "Plucky",
+    "pluckyLinks": {
+      "officialSite": "Site Officiel",
+      "download": "Télécharger",
+      "documentation": "Documentation",
+      "forum": "Forum"
+    },
+    "lockboxLocal": "Lockbox Local",
+    "lockboxLinks": {
+      "github": "Dépôt GitHub",
+      "releases": "Versions",
+      "issues": "Signaler un Problème"
+    },
+    "resourcesTitle": "Ressources",
+    "resourcesLinks": {
+      "configGuide": "Guide de Configuration",
+      "howToVideos": "Vidéos Tutoriels",
+      "troubleshooting": "Dépannage",
+      "faq": "FAQ"
+    },
+    "copyright": "Plucky & Lockbox Local. Conçu avec soin par",
+    "authorName": "Bleriot Noguia"
+  }
+}
