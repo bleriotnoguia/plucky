@@ -41,7 +41,16 @@ export function LockboxSection({ dict }: LockboxProps) {
           <div>
             <h3 className="text-2xl font-bold mb-4">{dict.infoTitle}</h3>
             <p className="text-[var(--text-secondary)] mb-4 leading-relaxed">
-              {dict.infoText1}
+              {dict.infoText1BeforeLink}
+              <a
+                href="https://lockbox.pluckeye.net/help"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[var(--accent)] font-medium underline underline-offset-2 hover:opacity-90"
+              >
+                {dict.infoText1LinkText}
+              </a>
+              {dict.infoText1AfterLink}
             </p>
             <p className="text-[var(--text-secondary)] mb-4 leading-relaxed">
               {dict.infoText2}

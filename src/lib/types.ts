@@ -54,7 +54,9 @@ export interface Dictionary {
     title: string;
     subtitle: string;
     infoTitle: string;
-    infoText1: string;
+    infoText1BeforeLink: string;
+    infoText1LinkText: string;
+    infoText1AfterLink: string;
     infoText2: string;
     viewOnGithub: string;
     download: string;
